@@ -1,0 +1,59 @@
+# IDE y editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Dependencias
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+pnpm-lock.yaml
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Cache y temporal
+.cache/
+tmp/
+temp/
+
+# Sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# PHP
+.php_cs.cache
+.phpunit.result.cache
+
+# Testing
+coverage/
+.coverage
+
+# Build
+dist/
+build/
+
+# Editores
+*.sublime-workspace
+.vimrc
+.idea/
+
+# Otros
+*.phar
+.php-version
